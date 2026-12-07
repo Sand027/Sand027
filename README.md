@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Oscar Sandoval 👋</h1>
+<h1 align="center">Hola, soy Oscar Sandoval </h1>
 
 <p align="center">
   Estudiante de <b>Ingeniería en Sistemas Computacionales</b> en el TecNM campus León, Guanajuato 🇲🇽<br>
