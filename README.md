@@ -45,9 +45,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Sand027/bikesafe"><img src="https://raw.githubusercontent.com/Sand027/bikesafe/main/media/demo.gif" alt="BikeSafe"></a>
+      <a href="https://sand027.github.io/bikesafe/"><img src="https://sand027.github.io/bikesafe/prototipo.jpg" alt="BikeSafe montado en el cuadro de la bicicleta" width="290"></a>
       <h3><a href="https://github.com/Sand027/bikesafe">🚲 BikeSafe</a></h3>
-      Alarma inteligente para bicicletas: reconoce al dueño por RFID, detecta intentos de robo, toma fotos cifradas, confirma personas con <b>IA (YOLOv5)</b> y avisa por <b>Telegram</b>.<br><br>
+      Alarma montada en el cuadro de la bici. Detecta movimientos repetidos, avisa por Telegram y permite desarmarla con una tarjeta RFID.<br><br>
+      <a href="https://sand027.github.io/bikesafe/">Probar la alarma</a><br><br>
       <code>ESP32</code> <code>MicroPython</code> <code>Python</code> <code>MQTT</code> <code>Firebase</code> <code>Impresión 3D</code><br><br>
       <sub>Proyecto en equipo con <a href="https://github.com/josuegoku2203-creator">@josuegoku2203-creator</a></sub>
     </td>
@@ -62,6 +63,16 @@
 </table>
 
 ---
+
+## Certificados y cursos
+
+| Credencial | Emisor | Fecha |
+| --- | --- | --- |
+| CCNA: Redes Empresariales, Seguridad y Automatización (certificado de curso) | Cisco Networking Academy · TecNM León | 12 ago 2026 |
+| JavaScript Essentials 2 | Cisco Networking Academy | 20 nov 2026 |
+| JavaScript Essentials 1 | Cisco Networking Academy | 19 nov 2026 |
+| Estudiante con certificación de Gemini, nivel universitario | Google for Education | 5 oct 2026 |
+| [Asistente web](https://capacitateparaelempleo.org/verifica/cc1aea37-cfd6-4bdd-9705-1297307b35cf/4c953476-1a18-404b-9c26-97a3cd1a1bb4) · 59 h | Capacítate para el Empleo | 17 sep 2026 |
 
 ##  Cómo trabajo
 
