@@ -36,10 +36,10 @@ Tablero para registrar consumos y residuos, calcular indicadores y dar seguimien
 
 | Credencial | Emisor | Fecha |
 | --- | --- | --- |
-| [Building effective human-agent teams (beta)](https://academy.claude.com/verify/595f8ccaa20ca31abb1fc0d21e684c65) · Insignia de finalización | Claude Academy | 22 dic 2026 |
-| [Claude 101](https://academy.claude.com/verify/72c229d5d6d73f41100c5058eadb6025) · Insignia de finalización | Claude Academy | 22 dic 2026 |
-| JavaScript Essentials 2 | Cisco Networking Academy | 20 nov 2026 |
-| JavaScript Essentials 1 | Cisco Networking Academy | 19 nov 2026 |
+| <img src="media/insignias/claude-equipos.png" width="32" height="32" alt=""> [Building effective human-agent teams (beta)](https://academy.claude.com/verify/595f8ccaa20ca31abb1fc0d21e684c65) · Insignia de finalización | Claude Academy | 22 dic 2026 |
+| <img src="media/insignias/claude-101.png" width="32" height="32" alt=""> [Claude 101](https://academy.claude.com/verify/72c229d5d6d73f41100c5058eadb6025) · Insignia de finalización | Claude Academy | 22 dic 2026 |
+| <img src="media/insignias/javascript-2.png" width="32" height="32" alt=""> JavaScript Essentials 2 | Cisco Networking Academy | 20 nov 2026 |
+| <img src="media/insignias/javascript-1.png" width="32" height="32" alt=""> JavaScript Essentials 1 | Cisco Networking Academy | 19 nov 2026 |
 | Estudiante con certificación de Gemini, nivel universitario | Google for Education | 5 oct 2026 |
 | [Asistente web](https://capacitateparaelempleo.org/verifica/cc1aea37-cfd6-4bdd-9705-1297307b35cf/4c953476-1a18-404b-9c26-97a3cd1a1bb4) · 59 h | Capacítate para el Empleo | 17 sep 2026 |
-| CCNA: Redes Empresariales, Seguridad y Automatización · Certificado de curso | Cisco Networking Academy · TecNM León | 12 ago 2026 |
+| <img src="media/insignias/ccna-redes.png" width="32" height="32" alt=""> CCNA: Redes Empresariales, Seguridad y Automatización · Certificado de curso | Cisco Networking Academy · TecNM León | 12 ago 2026 |
