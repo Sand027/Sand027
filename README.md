@@ -1,4 +1,4 @@
-#                           Oscar Sandoval
+<h1 align="center">Oscar Sandoval</h1>
 
 Estudio Ingeniería en Sistemas Computacionales en el TecNM campus León, Guanajuato. Desarrollo aplicaciones de escritorio para Windows, sistemas con ESP32 y aplicaciones web con Node.js y PostgreSQL.
 
