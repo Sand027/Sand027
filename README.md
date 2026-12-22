@@ -24,7 +24,7 @@
 
 ---
 
-## 🚀 Proyectos
+##  Proyectos
 
 <table>
   <tr>
@@ -63,7 +63,7 @@
 
 ---
 
-## 🧭 Cómo trabajo
+##  Cómo trabajo
 
 - ✅ **Pruebas automatizadas** y CI con GitHub Actions en cada proyecto.
 - 🔒 **Seguridad y privacidad primero:** sin claves en el código, datos cifrados, permisos validados en el servidor.
