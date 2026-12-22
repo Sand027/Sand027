@@ -36,11 +36,11 @@
       <a href="https://github.com/Sand027/senal-wifi/releases/latest">Descargar para Windows</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Sand027/optimizador-pc"><img src="https://raw.githubusercontent.com/Sand027/optimizador-pc/main/docs/capturas/limpieza.png" alt="Optimizador PC"></a>
-      <h3><a href="https://github.com/Sand027/optimizador-pc">🧹 Optimizador PC</a></h3>
-      Limpia basura y caché, encuentra archivos grandes y duplicados, controla procesos y apps de inicio. Un <code>.exe</code> de 110 KB que no necesita instalación.<br><br>
+      <a href="https://github.com/Sand027/optimizador-pc/tree/revision/optimizador"><img src="https://raw.githubusercontent.com/Sand027/optimizador-pc/revision/optimizador/docs/capturas/duplicados.png" alt="Optimizador PC con dos grupos de duplicados de ejemplo"></a>
+      <h3><a href="https://github.com/Sand027/optimizador-pc/tree/revision/optimizador">Optimizador PC</a></h3>
+      Utilidad portátil para Windows. Muestra qué ocupa espacio, analiza temporales y comprueba qué copia conservar antes de enviar duplicados a la papelera.<br><br>
       <code>PowerShell</code> <code>C#</code> <code>Windows Forms</code><br><br>
-      <a href="https://github.com/Sand027/optimizador-pc/releases/latest">⬇️ Descargar para Windows</a>
+      <a href="https://github.com/Sand027/optimizador-pc/releases/latest">Descargar para Windows</a>
     </td>
   </tr>
   <tr>
