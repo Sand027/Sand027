@@ -29,11 +29,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Sand027/senal-wifi"><img src="https://raw.githubusercontent.com/Sand027/senal-wifi/main/docs/capturas/resumen.png" alt="Señal"></a>
-      <h3><a href="https://github.com/Sand027/senal-wifi">📶 Señal</a></h3>
-      App de escritorio que diagnostica y optimiza tu WiFi: mejor canal, dispositivos conectados, velocidad, alertas y un asistente que configura <b>cualquier módem</b>.<br><br>
+      <a href="https://github.com/Sand027/senal-wifi/tree/revision/senal"><img src="https://raw.githubusercontent.com/Sand027/senal-wifi/revision/senal/docs/capturas/comparacion.png" alt="Señal comparando dos mediciones de ejemplo"></a>
+      <h3><a href="https://github.com/Sand027/senal-wifi/tree/revision/senal">Señal</a></h3>
+      App de Windows para revisar los canales WiFi y comparar mediciones de velocidad antes y después de un ajuste.<br><br>
       <code>Electron</code> <code>Node.js</code> <code>PowerShell</code> <code>UPnP / TR-064</code><br><br>
-      <a href="https://github.com/Sand027/senal-wifi/releases/latest">⬇️ Descargar para Windows</a>
+      <a href="https://github.com/Sand027/senal-wifi/releases/latest">Descargar para Windows</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Sand027/optimizador-pc"><img src="https://raw.githubusercontent.com/Sand027/optimizador-pc/main/docs/capturas/limpieza.png" alt="Optimizador PC"></a>
